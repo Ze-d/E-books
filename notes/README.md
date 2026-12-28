@@ -4,8 +4,8 @@
 
 | 书 | 分类目录 | 笔记 |
 |---|---|---|
-| 掌控习惯（Atomic Habits） | `Economics-and-Efficiency/` | [掌控习惯.md](掌控习惯.md) — 第 1 章「复利」类比的模型批判 |
-| 掌控习惯（Atomic Habits） | `Economics-and-Efficiency/` | [掌控习惯-第2章-身份认同的实证支撑.md](掌控习惯-第2章-身份认同的实证支撑.md) — 第 2 章「身份认同」的理论与实证补充 |
+| 掌控习惯（Atomic Habits） | `5-Economics-and-Efficiency/` | [掌控习惯.md](掌控习惯.md) — 第 1 章「复利」类比的模型批判 |
+| 掌控习惯（Atomic Habits） | `5-Economics-and-Efficiency/` | [掌控习惯-第2章-身份认同的实证支撑.md](掌控习惯-第2章-身份认同的实证支撑.md) — 第 2 章「身份认同」的理论与实证补充 |
 
 ## 命名约定
 
